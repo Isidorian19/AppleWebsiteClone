@@ -245,7 +245,7 @@ padding-left: 10px;
 
 /* second highlight styles */
 .second-highlight-wrapper {
-background-image: url("iphone11-pro-bg.jpg");
+background-image: url(iphone11-pro-bg.jpg);
 height: 580px;
 background-position: center;
 background-repeat: no-repeat;
@@ -272,7 +272,7 @@ font-size: 0.85em;
 
 /* third highlight styles */
 .third-highlight-wrapper {
-background-image: url("../images/home/iphone11-bg.jpg");
+background-image: url(iphone11-bg.jpg);
 height: 580px;
 background-position: center;
 background-repeat: no-repeat;
@@ -301,7 +301,7 @@ padding-top: 54px;
 }
 
 .fourth-highlight-wrapper .left-side-wrapper {
-background-image: url("../images/home/watch-series-5.jpg");
+background-image: url(watch-series-5.jpg);
 }
 .right-side-wrapper {
 height: 580px;
@@ -314,7 +314,7 @@ margin: 1% 1% 0% 0.5%;
 padding-top: 54px;
 }
 .fourth-highlight-wrapper .right-side-wrapper {
-background-image: url("../images/home/apple-card.jpg");
+background-image: url(apple-card.jpg);
 }
 .description-wraper {
 max-width: 430px;
@@ -331,10 +331,10 @@ background: #fff;
 }
 
 .fifth-highlight-wrapper .left-side-wrapper {
-background-image: url("../images/home/apple-tv-background.jpg");
+background-image: url(apple-tv-background.jpg);
 }
 .fifth-highlight-wrapper .right-side-wrapper {
-background-image: url("../images/home/air-pods.jpg");
+background-image: url(air-pods.jpg);
 color: #fff;
 background-size: initial;
 background-color: #000;
@@ -371,14 +371,14 @@ background: #fff;
 }
 
 .sixth-highlight-wrapper .left-side-wrapper {
-background-image: url("../images/home/macbook-pro.jpg");
+background-image: url(macbook-pro.jpg);
 background-size: initial;
 background-color: #fafafa;
 background-position: bottom;
 }
 
 .sixth-highlight-wrapper .right-side-wrapper {
-background-image: url("../images/home/new-ipad.jpg");
+background-image: url(new-ipad.jpg);
 }
 .product-title-small {
 font-weight: 700;
